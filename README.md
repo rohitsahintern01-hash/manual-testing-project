@@ -18,4 +18,4 @@ This project demonstrates manual testing of an e-commerce web application using 
 - Checkout
 
 ## 👨‍💻 Author
-Your Name
+Rohit
