@@ -1,2 +1,21 @@
-# manual-testing-project
-Manual Testing Project using Jira for an E-commerce Application
+# Manual Testing Project
+
+## 📌 Project Overview
+This project demonstrates manual testing of an e-commerce web application using Jira.
+
+## 🧪 Testing Type
+- Functional Testing
+- UI Testing
+
+## 🛠 Tools Used
+- Jira
+- Zephyr
+
+## 📂 Modules Covered
+- Login
+- Product Page
+- Cart
+- Checkout
+
+## 👨‍💻 Author
+Your Name
